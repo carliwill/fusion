@@ -1,0 +1,303 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-sans); }
+.section-header {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin: 1.5rem 0 0.75rem;
+  padding-bottom: 6px;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.card {
+  background: var(--color-background-primary);
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--border-radius-lg);
+  padding: 14px 16px;
+}
+.card-top { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
+.badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.b-teal { background: #E1F5EE; color: #0F6E56; }
+.b-purple { background: #EEEDFE; color: #3C3489; }
+.b-coral { background: #FAECE7; color: #993C1D; }
+.b-blue { background: #E6F1FB; color: #185FA5; }
+.b-amber { background: #FAEEDA; color: #854F0B; }
+.b-pink { background: #FBEAF0; color: #72243E; }
+.b-green { background: #EAF3DE; color: #3B6D11; }
+.card-name { font-size: 15px; font-weight: 500; color: var(--color-text-primary); }
+.card-loc { font-size: 12px; color: var(--color-text-secondary); margin-top: 1px; }
+.card-desc { font-size: 13px; color: var(--color-text-secondary); line-height: 1.55; }
+.funding {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  margin-top: 8px;
+}
+.flag { margin-right: 4px; }
+</style>
+
+<div style="padding: 0.5rem 0 2rem;">
+
+<div class="section-header">🇺🇸 United States — top 10</div>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Commonwealth Fusion Systems</div>
+        <div class="card-loc">Cambridge, MA</div>
+      </div>
+      <span class="badge b-teal">HTS Tokamak</span>
+    </div>
+    <div class="card-desc">MIT spinout building SPARC, a compact high-field tokamak using REBCO high-temperature superconducting magnets. Core bet: smaller magnets = cheaper reactor. ARC commercial plant (~400 MW) planned for Virginia, with Google as anchor buyer.</div>
+    <span class="funding">~$2.9B raised · SPARC target: 2026–27</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Helion Energy</div>
+        <div class="card-loc">Everett, WA</div>
+      </div>
+      <span class="badge b-purple">Pulsed FRC</span>
+    </div>
+    <div class="card-desc">Pulsed field-reversed configuration (FRC) that recovers electricity directly from the compression cycle — skipping the steam turbine entirely. 7 prototype generations built. Orion plant (50 MW) under construction; power purchase agreement with Microsoft from 2028.</div>
+    <span class="funding">~$1.1B raised + $1.8B milestones · Orion: 2028</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">TAE Technologies</div>
+        <div class="card-loc">Foothill Ranch, CA</div>
+      </div>
+      <span class="badge b-coral">Beam-driven FRC</span>
+    </div>
+    <div class="card-desc">Field-reversed configuration stabilized by neutral particle beams — a non-cryogenic, linear, steady-state approach targeting aneutronic (proton-boron) fuel. Longest-running private fusion company. Dec 2025 merger with Trump Media values it at ~$6B, creating the first publicly listed fusion play.</div>
+    <span class="funding">~$1.5B raised · Da Vinci plant: early 2030s</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Pacific Fusion</div>
+        <div class="card-loc">New Mexico</div>
+      </div>
+      <span class="badge b-blue">Pulsed EM Compression</span>
+    </div>
+    <div class="card-desc">Emerged from stealth Nov 2024 with a $900M Series A — the largest single fusion raise on record. Uses intense electromagnetic pulses to compress and magnetically confine fuel capsules (no lasers). $1B campus in New Mexico planned; net-energy target by 2030. Partners include General Atomics and Sandia National Labs.</div>
+    <span class="funding">~$900M raised · Net energy: 2030 target</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Zap Energy</div>
+        <div class="card-loc">Everett, WA</div>
+      </div>
+      <span class="badge b-amber">Sheared-flow Z-pinch</span>
+    </div>
+    <div class="card-desc">Eliminates magnets and lasers entirely. A powerful electric current passes through plasma, generating its own magnetic field that pinches and compresses it to fusion conditions. Nov 2025: device hit 10,000× atmospheric pressure, validating the concept. Backed by Chevron Technology Ventures.</div>
+    <span class="funding">~$338M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Xcimer Energy</div>
+        <div class="card-loc">Denver, CO</div>
+      </div>
+      <span class="badge b-coral">Excimer Laser ICF</span>
+    </div>
+    <div class="card-desc">Scales the NIF's laser-ignition breakthrough using excimer (UV gas) lasers already proven in semiconductor manufacturing — lower-power, longer-pulse, far cheaper than NIF's neodymium glass lasers. Building Vulcan, its next-gen machine to demonstrate engineering breakeven. DOE Milestone awardee.</div>
+    <span class="funding">~$118M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Focused Energy</div>
+        <div class="card-loc">Austin, TX / Darmstadt, DE</div>
+      </div>
+      <span class="badge b-coral">Laser ICF + proton ignition</span>
+    </div>
+    <div class="card-desc">Transatlantic spinout of TU Darmstadt and National Energetics. Uses a focused proton beam to ignite millimetre-scale fuel capsules (Pearl™ targets) designed for 30× better energy output vs NIF. DOE Milestone awardee; MoU with German utility RWE for a 1 GW plant in Hesse.</div>
+    <span class="funding">~$122M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Thea Energy</div>
+        <div class="card-loc">Princeton, NJ</div>
+      </div>
+      <span class="badge b-purple">Planar-coil stellarator</span>
+    </div>
+    <div class="card-desc">"Pixel" approach to stellarators: replaces complex 3D coils with arrays of small, identical planar superconducting magnets controlled by software. Mass-producible and rapidly optimizable. Helios plant design targets 390 MW at under $150/MWh. DOE Milestone awardee.</div>
+    <span class="funding">~$20M raised · Target commercial: ~2030</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Realta Fusion</div>
+        <div class="card-loc">Madison, WI</div>
+      </div>
+      <span class="badge b-green">Tandem Mirror</span>
+    </div>
+    <div class="card-desc">Revives the tandem mirror concept — a linear magnetic bottle that plugs plasma losses at each end — targeting industrial heat and power markets rather than grid electricity alone. DOE Milestone awardee. Spun out of UW-Madison plasma research.</div>
+    <span class="funding">~$48M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Avalanche Energy</div>
+        <div class="card-loc">Seattle, WA</div>
+      </div>
+      <span class="badge b-pink">Micro electrostatic</span>
+    </div>
+    <div class="card-desc">Building the smallest fusion reactor on the market — ~9 cm diameter, scaling to 25 cm. Uses high-voltage electric fields to trap and collide fuel particles (no heavy magnets). Compact size allows twice-weekly design iterations, a pace impossible for large devices. July 2025: operated at 300,000 V for hours.</div>
+    <span class="funding">~$84M raised</span>
+  </div>
+
+</div>
+
+<div class="section-header" style="margin-top: 2rem;">🇪🇺🇬🇧 Europe — top 10</div>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Proxima Fusion</div>
+        <div class="card-loc">Munich, Germany</div>
+      </div>
+      <span class="badge b-purple">HTS Stellarator</span>
+    </div>
+    <div class="card-desc">Spun out of Max Planck's W7-X stellarator program in 2023. Optimizing next-gen stellarator geometry using advanced computation and HTS magnets. Feb 2026: signed agreement with RWE and Bavaria to build Europe's first commercial fusion plant (Stellaris). 30+ European industrial partners in the Alpha Alliance.</div>
+    <span class="funding">~€130M raised · Stellaris: late 2030s</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Tokamak Energy</div>
+        <div class="card-loc">Oxfordshire, UK</div>
+      </div>
+      <span class="badge b-teal">Spherical Tokamak</span>
+    </div>
+    <div class="card-desc">Pioneered the compact spherical tokamak (ST) design — squeezing the doughnut into a near-sphere, which improves plasma efficiency. Leader in commercial HTS magnet development. $125M+ raised in 2025; DOE Milestone awardee; deep partnership with UK Atomic Energy Authority.</div>
+    <span class="funding">~$287M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Marvel Fusion</div>
+        <div class="card-loc">Munich, Germany</div>
+      </div>
+      <span class="badge b-coral">Ultrafast laser ICF</span>
+    </div>
+    <div class="card-desc">Pursues proton-boron (pB11) aneutronic fuel using ultrashort, high-contrast laser pulses on nanostructured targets — producing charged alpha particles that can be converted to electricity directly, sidestepping the steam cycle. €113M Series B in 2025; partnership with Colorado State University laser lab.</div>
+    <span class="funding">~€113M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Renaissance Fusion</div>
+        <div class="card-loc">Fontaine, France</div>
+      </div>
+      <span class="badge b-purple">Liquid-metal wall stellarator</span>
+    </div>
+    <div class="card-desc">HTS stellarator with a novel thick flowing liquid metal wall as the plasma-facing surface — absorbing neutrons and heat while eliminating solid wall erosion, a key long-term durability problem. Demonstrator planned late 2026; 1 GW plant targeted for early 2030s.</div>
+    <span class="funding">~€47M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Novatron Fusion</div>
+        <div class="card-loc">Stockholm, Sweden</div>
+      </div>
+      <span class="badge b-amber">Axisymmetric mirror</span>
+    </div>
+    <div class="card-desc">Building a stable axisymmetric mirror machine — a geometry that earlier mirror designs couldn't stabilize. Uses triple-force plugging (magnetic + ambipolar + RF ponderomotive) to confine plasma. First plasma achieved Jan 2025. Low-cost copper electromagnets keep construction costs down.</div>
+    <span class="funding">~€10M raised · Pilot site: Nordic region, 2030s</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Type One Energy</div>
+        <div class="card-loc">Madison, WI / EU presence</div>
+      </div>
+      <span class="badge b-purple">Optimized stellarator</span>
+    </div>
+    <div class="card-desc">Released the full design basis for Infinity Two, its stellarator pilot plant, in March 2025 — an unusually transparent public disclosure. Licensed HTS magnet technology; DOE Milestone awardee. Focused on precise computational optimization of stellarator magnetic geometry for commercial reliability.</div>
+    <span class="funding">DOE Milestone awardee</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Gauss Fusion</div>
+        <div class="card-loc">Munich, Germany</div>
+      </div>
+      <span class="badge b-teal">Gigawatt-class tokamak</span>
+    </div>
+    <div class="card-desc">Positioning itself as the architect of the first industrialized, gigawatt-class fusion power plant in Europe — pursuing a larger, conservative tokamak design rather than compact alternatives. Focused on supply chain and regulatory readiness for utility-scale deployment. Listed among EU's seven recognized fusion startups.</div>
+    <span class="funding">Early stage</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">First Light Fusion</div>
+        <div class="card-loc">Oxfordshire, UK</div>
+      </div>
+      <span class="badge b-blue">Projectile inertial confinement</span>
+    </div>
+    <div class="card-desc">Fires high-velocity projectiles at fusion fuel targets to create inertial confinement — no lasers or magnets needed for the implosion. Set the world pressure record (1.85 terapascals) in 2024. Pivoted in 2025 to licensing its pulsed-power technology rather than building its own plant, targeting defense and science markets.</div>
+    <span class="funding">~$108M raised</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">General Fusion</div>
+        <div class="card-loc">Vancouver, CA (EU/US operations)</div>
+      </div>
+      <span class="badge b-green">Magnetized target fusion</span>
+    </div>
+    <div class="card-desc">Compresses a magnetized plasma target inside a liquid metal vortex using mechanical pistons — a "middle path" between magnetic and inertial confinement. Backed by Jeff Bezos. Survived a near-collapse in 2025 (25% layoffs, emergency funding) and secured $73M+ by year-end to continue LM26 device development.</div>
+    <span class="funding">~$492M raised (total)</span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <div class="card-name">Focused Energy <span style="font-size:11px; font-weight:400; color:var(--color-text-tertiary)">(EU arm)</span></div>
+        <div class="card-loc">Darmstadt, Germany</div>
+      </div>
+      <span class="badge b-coral">Direct-drive laser IFE</span>
+    </div>
+    <div class="card-desc">The European base of the US–German transatlantic startup. TU Darmstadt spinout conducting target physics, laser optimization, and high-rep-rate target production. Signed MoU with RWE and state of Hesse in March 2025 for a 1 GW European fusion plant. Represents a notable bridging model between US DOE funding and EU energy policy.</div>
+    <span class="funding">See US listing · ~$122M combined</span>
+  </div>
+
+</div>
+</div>
